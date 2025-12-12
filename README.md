@@ -47,7 +47,7 @@ The confusion matrix confirms that **all predictions were correct**.
 
 ## 📁 Repository Structure
 
-📂 KNN-Classifier-Iris/
+📂 **KNN-Classifier-Iris/**
 │
 ├── knn_classifier.ipynb       # Jupyter Notebook with full code  
 ├── iris.csv                   # Dataset  
