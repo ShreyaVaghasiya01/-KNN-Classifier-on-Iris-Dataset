@@ -49,10 +49,11 @@ The confusion matrix confirms that **all predictions were correct**.
 
 📂 KNN-Classifier-Iris/
 │
-├── knn_classifier.ipynb # Jupyter Notebook with full code
-├── iris.csv # Dataset
-├── results.png # Confusion matrix heatmap (optional)
-└── README.md # Project documentation
+├── knn_classifier.ipynb       # Jupyter Notebook with full code  
+├── iris.csv                   # Dataset  
+├── results.png                # Confusion matrix heatmap (optional)  
+└── README.md                  # Project documentation
+
 
 
 ---
